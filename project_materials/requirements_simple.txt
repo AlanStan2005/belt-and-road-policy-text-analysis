@@ -1,0 +1,10 @@
+# 简化版依赖包 - 兼容性更好
+jieba
+pandas
+numpy
+matplotlib
+seaborn
+wordcloud
+PyYAML
+scikit-learn
+

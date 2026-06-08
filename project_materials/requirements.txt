@@ -1,0 +1,15 @@
+# 一带一路政策文件NLP分析系统 - 依赖包
+
+# 核心依赖
+jieba==0.42.1
+pandas==2.0.3
+numpy==1.24.3
+matplotlib==3.7.2
+seaborn==0.12.2
+wordcloud==1.9.2
+PyYAML==6.0.1
+
+# 可选依赖（用于高级分析）
+scikit-learn==1.3.0
+plotly==5.16.1
+
